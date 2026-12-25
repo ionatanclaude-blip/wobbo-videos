@@ -1,0 +1,7 @@
+voice/
+scenes/
+out/
+__pycache__/
+*.onnx
+voices.bin
+fonts/
