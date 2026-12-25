@@ -1,10 +1,43 @@
 {
  "goal": "Earn the first 20 US dollars from YouTube ads. Needs 1,000 subscribers and 4,000 long-form watch hours in 12 months (Shorts feed views do not count) or 10 million Shorts views in 90 days.",
  "ready": [
-  {"slug":"hole","type":"main","file":"episodes/01/hole.mp4","thumb":"episodes/01/thumb.png","title":"What If You Jumped Into a Hole Through the Earth?","description":"It would take you 38 minutes to fall out the other side. If you solve two very big problems first.\n\n0:00 The jump\n0:08 The deepest hole we ever dug\n0:26 A magic tunnel\n0:34 Problem 1: air\n0:47 Problem 2: the spin\n1:05 Falling\n1:16 At the centre\n1:27 The other side\n1:45 One last thing\n\nSource: A. R. Klotz, \"The Gravity Tunnel in a Non-Uniform Earth\" (2013), arxiv.org/abs/1308.1342\nThe fall assumes a tunnel with no air, dug from pole to pole.\n\n#science #earth #animation"},
-  {"slug":"flamingo","type":"short","file":"episodes/03/flamingo.mp4","title":"Flamingos Aren't Born Pink","description":"They hatch grey. So where does the pink come from? #shorts #flamingo #animals"}
+  {
+   "slug": "hole",
+   "type": "main",
+   "file": "episodes/01/hole.mp4",
+   "thumb": "episodes/01/thumb.png",
+   "title": "What If You Jumped Into a Hole Through the Earth?",
+   "description": "It would take you 38 minutes to fall out the other side. If you solve two very big problems first.\n\n0:00 The jump\n0:08 The deepest hole we ever dug\n0:26 A magic tunnel\n0:34 Problem 1: air\n0:47 Problem 2: the spin\n1:05 Falling\n1:16 At the centre\n1:27 The other side\n1:45 One last thing\n\nSource: A. R. Klotz, \"The Gravity Tunnel in a Non-Uniform Earth\" (2013), arxiv.org/abs/1308.1342\nThe fall assumes a tunnel with no air, dug from pole to pole.\n\n#science #earth #animation"
+  },
+  {
+   "slug": "flamingo",
+   "type": "short",
+   "file": "episodes/03/flamingo.mp4",
+   "title": "Flamingos Aren't Born Pink",
+   "description": "They hatch grey. So where does the pink come from? #shorts #flamingo #animals"
+  }
  ],
- "posted": [{"slug":"octopus","video_id":"nw_awZC_ijM","date":"2026-12-25"}],
- "scheduled_elsewhere": ["moon 2026-12-25","venus 2026-12-26","berry 2026-12-27"],
- "ideas": ["why honey almost never spoils","why you can't tickle yourself","why the sky is blue","how cats land on their feet","MAIN: what if Earth stopped spinning"]
+ "posted": [
+  {
+   "slug": "octopus",
+   "video_id": "nw_awZC_ijM",
+   "date": "2026-12-25"
+  },
+  {
+   "slug": "moon",
+   "video_id": "QZqRmWp9rxY",
+   "date": "2026-12-25"
+  }
+ ],
+ "scheduled_elsewhere": [
+  "venus 2026-12-26",
+  "berry 2026-12-27"
+ ],
+ "ideas": [
+  "why honey almost never spoils",
+  "why you can't tickle yourself",
+  "why the sky is blue",
+  "how cats land on their feet",
+  "MAIN: what if Earth stopped spinning"
+ ]
 }
