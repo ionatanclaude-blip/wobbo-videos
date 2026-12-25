@@ -15,6 +15,11 @@ def pop(t,a,d=.45):
     if k<=0: return 0
     q=k-1; return 1+2.4*q**3+1.4*q*q
 lerp=lambda a,b,k:a+(b-a)*k
+_sc=C.Context.scale
+def _safe(self,x,y=None):
+    y=x if y is None else y; f=lambda v: v if abs(v)>1e-3 else 1e-3
+    return _sc(self,f(x),f(y))
+C.Context.scale=_safe
 class G:
     def __init__(s,W,H): s.W,s.H=W,H; s.sf=C.ImageSurface(C.FORMAT_RGB24,W,H); s.c=C.Context(s.sf)
     def col(s,h,a=1): s.c.set_source_rgba(*rgb(h),a)
