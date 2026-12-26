@@ -27,10 +27,14 @@
    "slug": "moon",
    "video_id": "QZqRmWp9rxY",
    "date": "2026-12-25"
+  },
+  {
+   "slug": "venus",
+   "video_id": "XllNe-A3QOU",
+   "date": "2026-12-26"
   }
  ],
  "scheduled_elsewhere": [
-  "venus 2026-12-26",
   "berry 2026-12-27"
  ],
  "ideas": [
