@@ -32,11 +32,14 @@
    "slug": "venus",
    "video_id": "XllNe-A3QOU",
    "date": "2026-12-26"
+  },
+  {
+   "slug": "berry",
+   "video_id": "7mxsjL7Cvvk",
+   "date": "2026-12-27"
   }
  ],
- "scheduled_elsewhere": [
-  "berry 2026-12-27"
- ],
+ "scheduled_elsewhere": [],
  "ideas": [
   "why honey almost never spoils",
   "why you can't tickle yourself",
